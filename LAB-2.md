@@ -13,11 +13,11 @@ Lab Assignment #2
 
 ![](https://github.com/arcnb/Web-Cloud-repositry/blob/master/lab2/documentation/resume2.GIF)
 
-![](https://github.com/arcnb/Web-Cloud-repositry/blob/master/lab2/documentation/mini resume 1.GIF)
+![](https://github.com/arcnb/Web-Cloud-repositry/blob/master/lab2/documentation/mini%20resume%201.GIF)
 
-![](https://github.com/arcnb/Web-Cloud-repositry/blob/master/lab2/documentation/mini resume 2.GIF)
+![](https://github.com/arcnb/Web-Cloud-repositry/blob/master/lab2/documentation/mini%20resume%202.GIF)
 
-![](https://github.com/arcnb/Web-Cloud-repositry/blob/master/lab2/documentation/mini resume 3.GIF)
+![](https://github.com/arcnb/Web-Cloud-repositry/blob/master/lab2/documentation/mini%20resume%203.GIF)
 
 
 
